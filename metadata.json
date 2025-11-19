@@ -1,0 +1,5 @@
+{
+  "name": "Ring Fountain Simulator",
+  "description": "A physics simulation of the ring fountain phenomenon (Worthington jet) with real-time data logging, parameter controls, and AI-powered physics insights.",
+  "requestFramePermissions": []
+}
